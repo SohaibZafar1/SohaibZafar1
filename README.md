@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @SohaibZafar
-- 👀 I’m interested in Data Science, Energy Systems and Modeling
-- 🌱 I’m currently a PhD aspirant in Energy Policy and renewable systems
+- 👀 I’m interested in energy and power systems modeling
 - 📫 How to reach me: sohaibzaffarsandhu@gmail.com
 <!---
 SohaibZafar1/SohaibZafar1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
